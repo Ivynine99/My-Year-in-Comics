@@ -1,0 +1,10 @@
+outputs/
+photos/
+hf_cache/
+venv/
+__pycache__/
+*.zip
+.env
+*.env
+PROGRESS.md
+fonts/
