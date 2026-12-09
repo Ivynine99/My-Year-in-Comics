@@ -1,0 +1,15 @@
+torch
+diffusers>=0.30
+transformers>=4.44
+accelerate
+safetensors
+huggingface_hub
+peft
+openai>=1.66
+pydantic>=2
+gradio>=4
+pillow>=10
+opencv-python-headless<5
+opencv-python<5
+insightface
+onnxruntime-gpu
